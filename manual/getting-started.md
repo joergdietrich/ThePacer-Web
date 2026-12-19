@@ -5,6 +5,10 @@ title: Getting started
 
 The Pacer runs on Android phones. During each rep it plays a beat to step to, at the cadence that puts you on your target pace. To set that beat, it learns your stride from two things every phone has: GPS for your speed, and a motion sensor for your steps.
 
+## Installing
+
+Install The Pacer from [Google Play](https://play.google.com/store/apps/details?id=com.thepacer). It needs Android 7.0 or later.
+
 ## First-run setup
 
 The first time you open the app, it asks four questions, one per page. You can change every answer later in [Settings]({{ '/manual/settings/' | relative_url }}).
